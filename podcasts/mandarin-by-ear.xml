@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Mandarin by Ear</title>
+    <link>https://j0shuaisrael.github.io/podcasts/mandarin-by-ear.xml</link>
+    <atom:link href="https://j0shuaisrael.github.io/podcasts/mandarin-by-ear.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <description>Mandarin by Ear: short audio-first Mandarin lessons with Alex and Jordan — tones, everyday words, sentence frames, culture bites, and earworm-style review.</description>
+    <lastBuildDate>Mon, 07 Dec 2026 20:13:02 +0000</lastBuildDate>
+    <itunes:author>Alex and Jordan</itunes:author>
+    <itunes:summary>Mandarin by Ear: short audio-first Mandarin lessons with Alex and Jordan — tones, everyday words, sentence frames, culture bites, and earworm-style review.</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://muse.ai/podcasts/media/1380700518461351/ece86223-a233-406d-a931-f3adc5532e27/cover.png"/>
+    <image>
+      <url>https://muse.ai/podcasts/media/1380700518461351/ece86223-a233-406d-a931-f3adc5532e27/cover.png</url>
+      <title>Mandarin by Ear</title>
+      <link>https://j0shuaisrael.github.io/podcasts/mandarin-by-ear.xml</link>
+    </image>
+    <itunes:category text="Education">
+      <itunes:category text="Language Learning"/>
+    </itunes:category>
+    <itunes:category text="Education">
+      <itunes:category text="How To"/>
+    </itunes:category>
+    <item>
+      <title>Mandarin by Ear — Episode 3: Appearance, Clothes and Grooming</title>
+      <description>Alex and Jordan teach fourteen appearance words by ear: pants, soft, seam, collar, hem, handkerchief, comb, wristwatch, dry, lotion, cocoa butter, oily, rinse, and toddler, plus how Mandarin counts things with shape words and why a watch is never a gift.</description>
+      <pubDate>Mon, 07 Dec 2026 19:11:30 +0000</pubDate>
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/1380700518461351/ece86223-a233-406d-a931-f3adc5532e27/ep-9b84e10a-a7b6-4045-8818-d8dff58079a0.mp3</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1380700518461351/ece86223-a233-406d-a931-f3adc5532e27/ep-9b84e10a-a7b6-4045-8818-d8dff58079a0.mp3" length="9241470" type="audio/mpeg"/>
+      <itunes:author>Alex and Jordan</itunes:author>
+      <itunes:summary>Alex and Jordan teach fourteen appearance words by ear: pants, soft, seam, collar, hem, handkerchief, comb, wristwatch, dry, lotion, cocoa butter, oily, rinse, and toddler, plus how Mandarin counts things with shape words and why a watch is never a gift.</itunes:summary>
+      <itunes:duration>0:09:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Mandarin by Ear — Episode 2: People, Feelings, and Family Words</title>
+      <description>Alex and Jordan finish the people category: friend, colleague, daughter, mother-in-law, faint, born, funeral, new year, taste, lymphatic, cervix, ureter, and sad, plus why Mandarin adjectives need no word for am and how one small word marks finished events.</description>
+      <pubDate>Sat, 05 Dec 2026 04:49:04 +0000</pubDate>
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/1380700518461351/ece86223-a233-406d-a931-f3adc5532e27/ep-438f24b2-00a4-4247-84ea-b62b99b247b5.mp3</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1380700518461351/ece86223-a233-406d-a931-f3adc5532e27/ep-438f24b2-00a4-4247-84ea-b62b99b247b5.mp3" length="6641022" type="audio/mpeg"/>
+      <itunes:author>Alex and Jordan</itunes:author>
+      <itunes:summary>Alex and Jordan finish the people category: friend, colleague, daughter, mother-in-law, faint, born, funeral, new year, taste, lymphatic, cervix, ureter, and sad, plus why Mandarin adjectives need no word for am and how one small word marks finished events.</itunes:summary>
+      <itunes:duration>0:06:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Mandarin by Ear — Episode 1: People and the Body</title>
+      <description>Alex and Jordan teach fourteen people and body words by ear: family, heart, chest, rib cage, kidney, tendon, biceps, quads, ankle, shin, nape, lip, palm, and dimple, plus the frames for this is my and my body hurts.</description>
+      <pubDate>Sat, 05 Dec 2026 04:42:08 +0000</pubDate>
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/1380700518461351/ece86223-a233-406d-a931-f3adc5532e27/ep-a9d65fa2-67c7-40cc-8f90-ca831831c8b1.mp3</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1380700518461351/ece86223-a233-406d-a931-f3adc5532e27/ep-a9d65fa2-67c7-40cc-8f90-ca831831c8b1.mp3" length="8661630" type="audio/mpeg"/>
+      <itunes:author>Alex and Jordan</itunes:author>
+      <itunes:summary>Alex and Jordan teach fourteen people and body words by ear: family, heart, chest, rib cage, kidney, tendon, biceps, quads, ankle, shin, nape, lip, palm, and dimple, plus the frames for this is my and my body hurts.</itunes:summary>
+      <itunes:duration>0:09:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Mandarin by Ear — Pilot: Greetings, Tones, and the Earworm Method</title>
+      <description>Alex and Jordan teach Mandarin greetings by ear with the earworm method: every word slow, natural, then fast, chained and reviewed until it sticks. The four tones, hello and thank you, asking someone's name, and why Mandarin has no cases or verb tenses.</description>
+      <pubDate>Sat, 05 Dec 2026 04:37:42 +0000</pubDate>
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/1380700518461351/ece86223-a233-406d-a931-f3adc5532e27/ep-de6f59ba-a45b-462b-930a-3e77ef5fa659.mp3</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1380700518461351/ece86223-a233-406d-a931-f3adc5532e27/ep-de6f59ba-a45b-462b-930a-3e77ef5fa659.mp3" length="9182334" type="audio/mpeg"/>
+      <itunes:author>Alex and Jordan</itunes:author>
+      <itunes:summary>Alex and Jordan teach Mandarin greetings by ear with the earworm method: every word slow, natural, then fast, chained and reviewed until it sticks. The four tones, hello and thank you, asking someone's name, and why Mandarin has no cases or verb tenses.</itunes:summary>
+      <itunes:duration>0:09:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
