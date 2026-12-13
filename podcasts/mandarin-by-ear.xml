@@ -6,7 +6,7 @@
     <atom:link href="https://j0shuaisrael.github.io/podcasts/mandarin-by-ear.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <description>Mandarin by Ear: short audio-first Mandarin lessons with Alex and Jordan — tones, everyday words, sentence frames, culture bites, and earworm-style review.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 20:13:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:35:11 +0000</lastBuildDate>
     <itunes:author>Alex and Jordan</itunes:author>
     <itunes:summary>Mandarin by Ear: short audio-first Mandarin lessons with Alex and Jordan — tones, everyday words, sentence frames, culture bites, and earworm-style review.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,18 @@
     <itunes:category text="Education">
       <itunes:category text="How To"/>
     </itunes:category>
+    <item>
+      <title>Mandarin by Ear — Episode 4: Appearance, Dresses, Wallets and Sandals</title>
+      <description>Alex and Jordan finish the appearance category: dress, wallet, sandals, nail clippers and ten more words, plus booster verbs wear, take off and buy, pretty and ugly, new and old, today and often — all hammered home Earworms-style.</description>
+      <pubDate>Sun, 13 Dec 2026 19:34:54 +0000</pubDate>
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/1380700518461351/ece86223-a233-406d-a931-f3adc5532e27/ep-1fb9e090-6d11-44f1-b088-4fc533a77c17.mp3</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1380700518461351/ece86223-a233-406d-a931-f3adc5532e27/ep-1fb9e090-6d11-44f1-b088-4fc533a77c17.mp3" length="14289150" type="audio/mpeg"/>
+      <itunes:author>Alex and Jordan</itunes:author>
+      <itunes:summary>Alex and Jordan finish the appearance category: dress, wallet, sandals, nail clippers and ten more words, plus booster verbs wear, take off and buy, pretty and ugly, new and old, today and often — all hammered home Earworms-style.</itunes:summary>
+      <itunes:duration>0:14:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Mandarin by Ear — Episode 3: Appearance, Clothes and Grooming</title>
       <description>Alex and Jordan teach fourteen appearance words by ear: pants, soft, seam, collar, hem, handkerchief, comb, wristwatch, dry, lotion, cocoa butter, oily, rinse, and toddler, plus how Mandarin counts things with shape words and why a watch is never a gift.</description>
